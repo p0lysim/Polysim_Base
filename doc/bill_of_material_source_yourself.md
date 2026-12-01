@@ -23,7 +23,7 @@ Everything you need to build the Polysim Base, grip and bracket without the kit.
 
 ## 2. Base hardware
 
-These totals are summed from the per-step lists of the assembly guide (PDF steps 0–9). Screws are DIN 912 socket head cap screws, A2 stainless, unless noted. The visible top-cover and boot screws are black steel (12.9) in the original build. Fasteners are cheap and usually sold in packs of 50–200, so buy a few spares.
+These totals are the same as the hardware page of the [assembly guide](Polysim_Base_Assembly_Guide.pdf) (steps 0–14). Each step list was checked against `Base.step`, and the screw lengths were measured on the CAD bodies. Screws are DIN 912 socket head cap screws, A2 stainless, unless noted. The visible top-cover, boot-cover and dummy-plate screws are black steel (12.9) in the original build. Fasteners are cheap and usually sold in packs of 50–200, so buy a few spares.
 
 | Item | Qty |
 |---|---|
@@ -31,12 +31,15 @@ These totals are summed from the per-step lists of the assembly guide (PDF steps
 | M3×8 | 11 |
 | M3×10 | 1 |
 | M3×14 | 8 |
-| M4×6 (or M4×8), black | 5 |
+| M4×8, black (boot cover plate) | 5 |
 | M4×10 | 3 |
 | M4×12 | 1 |
-| M4×18 (two of them may be M4×20) | 3 |
-| M4×25 (black for the top cover) | 12 |
-| M4×30 | 11 |
+| M4×18 | 1 |
+| M4×20, black (top plate) | 2 |
+| M4×25 | 5 |
+| M4×25, black (dummy plate) | 4 |
+| M4×30 | 10 |
+| M4×30, black (top plate) | 2 |
 | M4×60 | 2 |
 | M8×90 button head screw (ISO 7380, class 10.9) | 4 |
 | Heat-set insert M3 (Ruthex M3 "short", 4 mm) | 13 |
@@ -46,19 +49,20 @@ These totals are summed from the per-step lists of the assembly guide (PDF steps
 | Barrel nut M4 | 2 |
 | Nylon washer M3 | 11 |
 | Nylon washer M4 | 4 |
-| Shaft retaining ring Ø8 mm (2 used as circlips in PDF step 1, 2 as brake rings in PDF steps 3–4) | 4 |
+| Washer M4, Ø12 mm, steel (DIN 9021, one on each centring spring) | 2 |
+| Shaft retaining ring Ø8 mm (2 used as circlips on the cams in step 1, 2 as brake rings in steps 4 and 6) | 4 |
 | Ball bearing 604ZZ (4×12×4 mm) | 6 |
 | Ball bearing 685-2RS (5×11×5 mm) | 2 |
 | Ball bearing 688ZZ, thin (8×16×4 mm) | 4 |
-| Ball bearing 61803-2RS (17×26×5 mm) | 3 |
+| Ball bearing 61803-2RS (17×26×5 mm): 3 pressed into the side plates and the large plate, 1 loose | 4 |
 | Compression spring, Ø12 mm outer diameter (yellow die-spring type) | 2 |
-| Felt pad (brakes) | 2 |
+| Felt strip, self-adhesive (brakes) | 2 |
 | Neodymium disc magnet **5×2 mm, diametrically magnetised** | 2 |
 | 4-pole jack socket, female (grip connector) | 1 |
 | JST PH 4-pin cable (encoder cables) | 3 |
 | USB-C to USB-A data cable, 2 m | 1 |
 
-> The original purchasing spreadsheet lists slightly different quantities for a few items (for example four 61803 bearings). If a count looks wrong during assembly, check `Base.step`.
+> In the CAD, the names of a few cover screws do not match their length: the bodies named `M4x25` are M4×20 and those named `M4x20` are M4×30. The lengths above are the measured ones. If a count looks wrong during assembly, check `Base.step`.
 
 ## 3. Grip hardware (per grip)
 
