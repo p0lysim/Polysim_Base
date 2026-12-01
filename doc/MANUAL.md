@@ -5,7 +5,7 @@
 
 ![Polysim Base kit contents](images/kit_contents.jpg)
 
-How to build, set up and use the **Polysim Base**, its **grip** and its **desk bracket**. The exploded views are in the [assembly guide (PDF)](Polysim_Base_Assembly_Guide.pdf), referred to here as *PDF steps 0–9*.
+How to build, set up and use the **Polysim Base**, its **grip** and its **desk bracket**. The exploded views are in the [assembly guide (PDF)](Polysim_Base_Assembly_Guide.pdf), referred to here as *PDF steps 0–15*.
 
 ---
 
@@ -157,7 +157,7 @@ A USBasp works too: connect its 6-pin cable with pin 1 on MISO.
 
 ### 7.2 Base
 
-<a href="Polysim_Base_Assembly_Guide.pdf"><img src="images/assembly_guide_preview.svg" alt="Preview of the base assembly guide (PDF, 21 pages): cover, step 2, wiring overview and final assembly" width="760"></a>
+<a href="Polysim_Base_Assembly_Guide.pdf"><img src="images/assembly_guide_preview.svg" alt="Preview of the base assembly guide (PDF, 22 pages): cover, step 2, wiring overview and final assembly" width="760"></a>
 
 <a href="Polysim_Base_Assembly_Guide.pdf"><img src="images/open-guide.svg" alt="Open the assembly guide (PDF)" width="312"></a>
 
@@ -181,7 +181,7 @@ Use `hardware/STEP/Grip G1.step` (or `Grip G2.step`) as the reference for part p
 ### 7.5 Tuning
 
 - **Centering force** comes from the two compression springs pushing on the cams. Stiffer or longer springs give a firmer return to centre.
-- **Friction / damping** comes from the felt pads in the two brake assemblies (PDF steps 3 and 4). Start with the brake screws loose and tighten them gradually. Check that the stick still returns to centre on its own.
+- **Friction / damping** comes from the felt pads in the two brake assemblies (PDF steps 4 and 6). Start with the brake screws loose and tighten them gradually. Check that the stick still returns to centre on its own.
 - **Recalibrate** (§8.4) after any mechanical change.
 
 ---
@@ -247,7 +247,7 @@ No driver is needed: your simulator detects the base as a standard joystick name
 | Nothing appears in `joy.cpl` | Charge-only USB cable, firmware not flashed, or a power problem | Use a USB data cable. If the board shows up as *Arduino Micro*, only the bootloader is present: flash the firmware (§6.2). |
 | The software shows the base in red | The software only looks for the Polysim USB identity | Check that `joy.cpl` lists *Polysim Base*. Close other programs that may hold the COM port (serial monitors, PlatformIO). |
 | The grip is shown in red | Jack not fully inserted, wiring error on `GRIP_A`, or grip not programmed | Unplug the USB cable, reseat the grip and tighten the ring. Check the VCC / GND / SDA / SCL order on both sides. Reprogram the grip (§6.3). |
-| An axis does not move or jumps | Magnet missing, off-centre or too far from the sensor; encoder cable on the wrong connector | Check the magnet and encoder board mounting (PDF steps 0, 3 and 6) and the `ENC_X` / `ENC_Y` cables. Recalibrate. |
+| An axis does not move or jumps | Magnet missing, off-centre or too far from the sensor; encoder cable on the wrong connector | Check the magnet and encoder board mounting (PDF steps 0, 3 and 9) and the `ENC_X` / `ENC_Y` cables. Recalibrate. |
 | The axis range is too small or off-centre | Calibration missing or outdated | Recalibrate (§8.4). Move to every corner in step 1 and let go in step 2. |
 | A new grip calibration has no effect | It is applied when the base restarts | Unplug and replug the base. |
 | The software is very slow to start | No Internet, or the update server does not respond | Wait (up to about 100 s) or connect to the Internet. |
