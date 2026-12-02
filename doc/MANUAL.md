@@ -56,7 +56,7 @@ You should be comfortable with 3D printing and mechanical assembly. You will nee
 
 - an FDM 3D printer;
 - a soldering iron with an insert tip, for the heat-set inserts;
-- hex keys (2.5, 3 and 5 mm), a small flat screwdriver and circlip pliers;
+- hex keys (2.5, 3 and 5 mm) and a small flat screwdriver;
 - a Windows 10/11 PC, for the configuration software.
 
 ---
