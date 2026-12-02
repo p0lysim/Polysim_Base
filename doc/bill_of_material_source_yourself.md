@@ -23,7 +23,7 @@ Everything you need to build the Polysim Base, grip and bracket without the kit.
 
 ## 2. Base hardware
 
-These totals are the same as the hardware page of the [assembly guide](Polysim_Base_Assembly_Guide.pdf) (steps 0–15). Each step list was checked against `Base.step`, and the screw lengths were measured on the CAD bodies. Screws are DIN 912 socket head cap screws, A2 stainless, unless noted. The visible top-cover, boot-cover and dummy-plate screws are black steel (12.9) in the original build. Fasteners are cheap and usually sold in packs of 50–200, so buy a few spares.
+These totals add up the kit contents listed step by step on pages 3–4 of the [assembly guide](Polysim_Base_Assembly_Guide.pdf) (steps 0–15). Each step list was checked against `Base.step`, and the screw lengths were measured on the CAD bodies. Screws are DIN 912 socket head cap screws, A2 stainless, unless noted. The visible top-cover, boot-cover and dummy-plate screws are black steel (12.9) in the original build. Fasteners are cheap and usually sold in packs of 50–200, so buy a few spares.
 
 | Item | Qty |
 |---|---|
@@ -49,7 +49,7 @@ These totals are the same as the hardware page of the [assembly guide](Polysim_B
 | Barrel nut M4 | 2 |
 | Nylon washer M3 | 11 |
 | Nylon washer M4 | 4 |
-| Washer M4, Ø12 mm, steel (DIN 9021, one on each centring spring) | 2 |
+| Washer M4, steel (DIN 125, Ø9 mm, one on each centring spring) | 2 |
 | Shaft retaining ring Ø8 mm (circlips of the cam barrel nuts, step 1) | 2 |
 | Brake ring, steel tube 17 × 19.3 × 10 mm with an M3 hole (around each bearing lock, steps 4 and 6) | 2 |
 | Ball bearing 604ZZ (4×12×4 mm) | 6 |
